@@ -182,7 +182,7 @@ When using namespaces, the autocompletion feature is enable by default.
 If autocomplete detect multiple possibilities, it will display them.
 
 <p align="center">
-    <img src="docs/assets/command/command-with-namespace-and-autocomplete.png">
+    <img src="https://github.com/DrSmithFr/go-console/blob/master/docs/assets/command/command-with-namespace-and-autocomplete.png">
 </p>
 
 Autocomplete works with namespaces, so it will autocomplete every part separated by `:`.
