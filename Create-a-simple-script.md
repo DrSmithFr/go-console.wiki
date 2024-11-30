@@ -1,3 +1,5 @@
+# go_console.Script
+
 When you want to create a simple command, you must create a `go_console.Script` object.
 In this case, can get rid of `go_console.Script.Name` and `go_console.Script.Runner`.
 
