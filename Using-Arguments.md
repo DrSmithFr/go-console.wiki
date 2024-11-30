@@ -1,5 +1,3 @@
-# Using Arguments
-
 Arguments are the strings - separated by spaces - that come after the command name itself. They are ordered, and can be
 optional or required and/or list. 
 
