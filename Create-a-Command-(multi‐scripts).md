@@ -84,7 +84,7 @@ func externalRunner(cmd *go_console.Script) go_console.ExitCode {
 Calling a command without arguments (or with only --help) will display the help
 
 <p align="center">
-    <img src="docs/assets/command/command-help.png">
+    <img src="https://github.com/DrSmithFr/go-console/blob/master/docs/assets/command/command-help.png">
 </p>
 
 ## Defined an entry point for multiples scripts using namespaces
@@ -173,7 +173,7 @@ func displayCommandName(cmd *go_console.Script) go_console.ExitCode {
 Calling the command without arguments (or with only --help) will display the help, sorted by namespace
 
 <p align="center">
-    <img src="docs/assets/command/command-with-namespace.png">
+    <img src="https://github.com/DrSmithFr/go-console/blob/master/docs/assets/command/command-with-namespace.png">
 </p>
 
 ### Autocompletion when using namespaces
