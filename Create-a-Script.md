@@ -48,7 +48,7 @@ We strongly recommend that you define a description for your command, arguments 
 `./command --help`
 
 <p align="center">
-    <img src="docs/assets/command/script-show-help.png">
+    <img src="https://github.com/DrSmithFr/go-console/blob/master/docs/assets/command/script-show-help.png">
 </p>
 
 ## Script Input
